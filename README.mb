@@ -1,0 +1,132 @@
+# Sistema de Gestión de Posts - Laravel 12
+
+Proyecto desarrollado en Laravel 12 como parte de las prácticas de Programación Web.
+
+---
+
+# Tecnologías utilizadas
+
+- Laravel 12
+- PHP 8.2
+- MySQL / MariaDB
+- Blade
+- TailwindCSS
+- Laravel Breeze
+- Git & GitHub
+
+---
+
+# Funcionalidades
+
+## Práctica 1
+- Sistema de autenticación
+- Login y registro
+- Roles y permisos
+- Middleware personalizado
+
+## Práctica 2
+- CRUD de Posts
+- Categorías
+- Tags
+- Validaciones
+
+## Práctica 3
+- Relaciones Eloquent
+- Comentarios
+- Adjuntos
+- Relaciones many-to-many
+
+## Práctica 4
+- Factories y Seeders
+- Datos de prueba
+- Generación automática de registros
+
+## Práctica 5
+- Dashboard administrativo
+- Sistema de auditoría
+- Middleware admin
+- Panel administrativo
+
+---
+
+# Instalación
+
+## Clonar repositorio
+
+```bash
+git clone https://github.com/leonrodri669-ui/practica1-autenticacion.git
+```
+
+---
+
+## Entrar al proyecto
+
+```bash
+cd practica1-autenticacion
+```
+
+---
+
+## Instalar dependencias
+
+```bash
+composer install
+```
+
+```bash
+npm install
+```
+
+---
+
+## Configurar variables de entorno
+
+```bash
+cp .env.example .env
+```
+
+---
+
+## Generar key
+
+```bash
+php artisan key:generate
+```
+
+---
+
+## Ejecutar migraciones
+
+```bash
+php artisan migrate --seed
+```
+
+---
+
+## Levantar servidor
+
+```bash
+php artisan serve
+```
+
+---
+
+# Usuarios de prueba
+
+## Administrador
+
+Correo:
+```plaintext
+admin@uptex.edu.mx
+```
+
+Contraseña:
+```plaintext
+password
+```
+
+---
+
+# Autor
+
+Leonardo Rodriguez Gonzalez
